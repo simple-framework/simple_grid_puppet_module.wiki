@@ -1,5 +1,3 @@
-## Steps to have the Puppet development environment
-
 [Puppet Master machine:]
   Puppet Master 2.8.1
   Puppet 4.19.12
