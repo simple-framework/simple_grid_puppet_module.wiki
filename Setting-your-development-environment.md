@@ -1,16 +1,11 @@
-##Steps to have the Puppet development environment
+## Steps to have the Puppet development environment
 
-[Puppet Master machine:](## Puppet Master)
+[Puppet Master machine:]
   Puppet Master 2.8.1
   Puppet 4.19.12
   Ruby 2.3.7
     GEM 2.7.7
       cri  2.10.1
-
-An optional [Development environment](## Development environment)
-
-And for Workernode's and CREAM's [Puppet Client:](## Puppet Client)
-  Puppet 4.19.12
 
 ## Puppet Master
 
