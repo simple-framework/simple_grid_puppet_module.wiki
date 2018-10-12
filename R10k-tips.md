@@ -56,3 +56,5 @@ Restart puppet server
 ```
 systemctl restart puppetserver
 ```
+Reference:
+https://puppet.com/docs/pe/2017.2/r_n_p_full_example.html
