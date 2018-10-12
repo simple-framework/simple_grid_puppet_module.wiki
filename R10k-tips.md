@@ -47,3 +47,9 @@ And add this line to /etc/puppetlabs/puppet/puppet.conf
 node_terminus = exec
 external_nodes = /enc.sh
 ```
+
+Restart puppet server
+
+```
+systemctl restart puppetserver
+```
