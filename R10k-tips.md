@@ -5,7 +5,7 @@ After run your r10k script at first time:
 
 git submodule update --init --recursive
 
-/etc/puppetlabs/code/environments/module_10/site/simple_grid
+cd /etc/puppetlabs/code/environments/module_10/site/simple_grid
 
 git remote -v
 
@@ -46,6 +46,9 @@ And add this line to /etc/puppetlabs/puppet/puppet.conf
 ```
 node_terminus = exec
 external_nodes = /enc.sh
+
+[agent]
+server =  puppet-server.cern.ch
 ```
 
 Restart puppet server
