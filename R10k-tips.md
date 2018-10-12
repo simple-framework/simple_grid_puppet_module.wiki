@@ -16,3 +16,34 @@ git checkout -b issue_10
 git pull origin issue_10
 
 ```
+
+Now we create External node Classifier (ENC)
+
+```
+[root@puppet-server simple_grid]# touch /enc.sh
+[root@puppet-server simple_grid]# chmod +x /enc.sh
+[root@puppet-server simple_grid]# chown puppet /enc.sh
+[root@puppet-server simple_grid]# vim /enc.sh
+[root@puppet-server simple_grid]# /./enc.sh
+
+```
+Edit ./enc.sh
+```
+#!/bin/bash
+echo "---"
+echo "classes:"
+if [ "$1" = "$(hostname -f)" ]
+then
+        echo "   - role::puppet_master"
+else
+        echo "   - role::cream_ce"
+fi
+exit 0
+```
+
+And add this line to /etc/puppetlabs/puppet/puppet.conf
+
+```
+node_terminus = exec
+external_nodes = /enc.sh
+```
