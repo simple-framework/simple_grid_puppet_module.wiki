@@ -57,40 +57,26 @@ Restart puppet server
 systemctl restart puppetserver
 ```
 
-ENC and ENV
-```
- vim r10k/r10k.yaml
-  429  r10k deploy environment -p
-  430  ls
-  431  cd code/
-  432  ls
-  433  cd environments/
-  434  ls
-  435  cd master/
-  436  ls
-  437  cd site/simple_grid/
-  438  ls
-  439  cd -
-  440  git submodule --help
-  441  git submodule status
-  442  ls
-  443  vim .gitmodules
-  444  git submodule sync
-  445  vim .gitmodules
-  446  git submodule update --init --recursive
-  447  cd site/simple_grid/
-  448  ls
-  449  git status
-  450  git remote -v
-  451  git checkout master
-  452  git branch -v
-  453  git fetch origin
-  454  git fetch
-  455  git checkout -b issue_10
-  456  git pull origin issue_10
-  457  git log --oneline
-```
+## ENC and ENV on git
 
+**simple_grid_puppet_module** is a submodule inside **simple_grid_puppet_env**
+
+```
+vim r10k/r10k.yaml
+r10k deploy environment -p
+cd /etc/puppetlabs/code/environments/master/site/simple_grid/
+git submodule status
+vim .gitmodules
+git submodule sync
+git submodule update --init --recursive
+git checkout master
+git branch -v
+git fetch origin
+git fetch
+git checkout -b issue_10
+it pull origin issue_10
+git log --oneline
+```
 
 Reference:
 https://puppet.com/docs/pe/2017.2/r_n_p_full_example.html
