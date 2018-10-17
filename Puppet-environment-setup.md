@@ -103,6 +103,18 @@ r10k deploy environment -p
 *For the Puppet+R10k and "Role x profile" stuff check it out on*
 https://puppet.com/docs/pe/2017.2/r_n_p_full_example.html
 
+
+## vim puppet syntax highlight 
+
+``` 
+cd /root/
+git clone https://github.com/ricciocri/vimrc .vim
+cd .vim
+git pull && git submodule init && git submodule update && git submodule status
+cd /root/
+ln -s .vim/.vimrc .
+```
+
 ## Puppet Client
 
 (Puppet 4.19.12)
