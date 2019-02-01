@@ -24,6 +24,9 @@ yum install puppet-agent
 
 ```
 wget -P /tmp/simple_grid https://github.com/WLCG-Lightweight-Sites/simple_grid_puppet_module/archive/master.zip
+unzip /tmp/simple_grid/master.zip -d /tmp/simple_grid/
+puppet module build /tmp/simple_grid/simple_grid_puppet_module-master/
+
 ```
 
 Note: Once the module has been released on Puppet Forge, you can use ```puppet module install maany/simple-grid``` to automatically download and install the puppet module for you.
