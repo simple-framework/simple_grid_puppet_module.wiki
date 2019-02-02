@@ -26,10 +26,11 @@ yum install puppet-agent
 wget -P /tmp/simple_grid https://github.com/WLCG-Lightweight-Sites/simple_grid_puppet_module/archive/master.zip
 unzip /tmp/simple_grid/master.zip -d /tmp/simple_grid/
 puppet module build /tmp/simple_grid/simple_grid_puppet_module-master/
+puppet module install /tmp/simple_grid/simple_grid_puppet_module-master/pkg/maany-simple-0.1.0.tar.gz
 
 ```
 
-Note: Once the module has been released on Puppet Forge, you can use ```puppet module install maany/simple-grid``` to automatically download and install the puppet module for you.
+Note: Once the module has been released on Puppet Forge, you can use ```puppet module install maany/simple-grid``` to automatically download and install the puppet module.
 
 ## Preparing a site level configuration file.
 
@@ -61,13 +62,13 @@ puppet apply --modulepath /etc/puppetlabs/code/environments/production/modules -
 
 ## Signing certificate requests from LC's on CM
 
-On your CM node, see the ceritificate requests from LC's using:
+On your CM node, see the certificate requests from LC's using:
  
 ```
 puppet cert show -all
 ```
 
-And sign the ceriticicate requests from the LC nodes using
+And sign the certificate requests from the LC nodes using
 
 ```
 puppet cert sign --all
