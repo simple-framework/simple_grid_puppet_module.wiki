@@ -24,6 +24,7 @@ yum install puppet-agent
 
 **Eraldo - yum install -y wget unzip **
 ```
+yum install -y wget unzip
 wget -P /tmp/simple_grid https://github.com/WLCG-Lightweight-Sites/simple_grid_puppet_module/archive/master.zip
 unzip /tmp/simple_grid/master.zip -d /tmp/simple_grid/
 puppet module build /tmp/simple_grid/simple_grid_puppet_module-master/
