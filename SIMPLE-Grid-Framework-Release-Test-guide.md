@@ -37,7 +37,7 @@ Note: Once the module has been released on Puppet Forge, you can use ```puppet m
 
 1. On the CM node, you can use the command below to generate a sample site level configuration file for you at /etc/simple_grid/site_config/site_level_configuration_file
 
-**Remember to change simple module dir from simple to simple_grid**
+**Remember to change simple module dir from simple to simple_grid** XXX
 ```
 puppet apply -e 'class{"simple_grid::install::config_master::simple_installer::create_sample_site_level_config_file":}'
 
@@ -47,6 +47,11 @@ puppet apply -e 'class{"simple_grid::install::config_master::simple_installer::c
 ## Simple Installer for CM
 After writing the site level configuration file, run the simple installer on the CM node using to validate your site level confiuration file and install/configure various components of the SIMPLE framework on CM:
 
+**Change /etc/puppetlabs/code/environments/production/modules/simple_grid/data/common.yaml to release:** XXX
+```
+simple_grid::mode: "%{hiera('simple_grid::mode::release')}"
+```
+Then...
 ```
 puppet apply --modulepath /etc/puppetlabs/code/environments/production/modules -e 'class{"simple_grid::install::config_master::simple_installer":}'
 
