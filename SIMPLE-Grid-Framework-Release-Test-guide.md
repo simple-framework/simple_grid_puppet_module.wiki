@@ -39,6 +39,9 @@ Note: Once the module has been released on Puppet Forge, you can use ```puppet m
 
 **Remember to change simple module dir from simple to simple_grid** XXX
 ```
+mv /etc/puppetlabs/code/environments/production/modules/simple /etc/puppetlabs/code/environments/production/modules/simple_grid
+```
+```
 puppet apply -e 'class{"simple_grid::install::config_master::simple_installer::create_sample_site_level_config_file":}'
 
 ```
