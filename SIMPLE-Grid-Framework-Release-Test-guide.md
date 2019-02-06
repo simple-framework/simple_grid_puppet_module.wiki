@@ -22,7 +22,6 @@ yum install puppet-agent
 
 1. Download the [simple grid puppet module]()on all of your nodes inside /etc/puppetlabs/code/environments/production/modules/
 
-**Eraldo - yum install -y wget unzip **
 ```
 yum install -y wget unzip
 wget -P /tmp/simple_grid https://github.com/WLCG-Lightweight-Sites/simple_grid_puppet_module/archive/master.zip
@@ -38,6 +37,7 @@ Note: Once the module has been released on Puppet Forge, you can use ```puppet m
 
 1. On the CM node, you can use the command below to generate a sample site level configuration file for you at /etc/simple_grid/site_config/site_level_configuration_file
 
+**Remember to change simple module dir from simple to simple_grid**
 ```
 puppet apply -e 'class{"simple_grid::install::config_master::simple_installer::create_sample_site_level_config_file":}'
 
