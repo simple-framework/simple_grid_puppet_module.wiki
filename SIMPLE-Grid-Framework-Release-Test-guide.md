@@ -57,6 +57,12 @@ puppet apply --modulepath /etc/puppetlabs/code/environments/production/modules -
 
 ```
 
+**Errors related to puppet forge as expected, since the module isn't on the forge** XXX
+"
+Error: 'puppet module install maany-simple_grid --version 1.0.0 --environment simple' returned 1 instead of one of [0]
+Error: /Stage[main]/Simple_grid::Components::Ccm::Install/Exec[Installing Simple Grid Puppet Module from Puppet Forge]/returns: change from 'notrun' to ['0'] failed: 'puppet module install maany-simple_grid --version 1.0.0 --environment simple' returned 1 instead of one of [0]
+"
+
 If there are errors related to the site level configuration file, please make the corrections and re-run the command until it executes successfully.
 
 ## Simple Installer for LC's
